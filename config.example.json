@@ -1,0 +1,90 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 19500,
+    "lanEnabled": false,
+    "authToken": "",
+    "wsHeartbeatMs": 15000
+  },
+  "bridge": {
+    "host": "127.0.0.1",
+    "port": 19429,
+    "token": "",
+    "heartbeatInterval": 30000,
+    "heartbeatTimeout": 10000,
+    "heartbeatMaxFailures": 3,
+    "requestTimeout": 30000
+  },
+  "dataSource": {
+    "strategy": "auto",
+    "timeoutMs": 10000,
+    "maxConcurrency": 4,
+    "scanDelayMs": 500,
+    "searchFallback": true
+  },
+  "realtime": {
+    "pollIntervalMs": 5000,
+    "levelsRefreshMs": 1800000,
+    "alertRules": {
+      "chasePct": 7,
+      "dropPct": -5,
+      "volRatio": 3,
+      "cooldownSec": 300
+    },
+    "observeEnabled": true,
+    "observeRules": {
+      "fastRisePct5m": 2,
+      "fastDropPct5m": -2,
+      "cooldownSec": 600
+    }
+  },
+  "scheduler": {
+    "klineRefreshSec": 60,
+    "technicalSec": 180,
+    "marketRefreshSec": 300,
+    "sectorsRefreshSec": 600,
+    "riskSec": 300,
+    "dailyCloseTime": "15:05",
+    "backupHour": 0
+  },
+  "cache": {
+    "ttlMinutes": {
+      "day": 10,
+      "week": 30,
+      "month": 60,
+      "quarter": 60,
+      "60min": 1,
+      "120min": 1
+    }
+  },
+  "score": {
+    "weights": {
+      "trend": 0.25,
+      "momentum": 0.20,
+      "volume": 0.15,
+      "swing": 0.15,
+      "risk": 0.10,
+      "pattern": 0.15
+    }
+  },
+  "account": {
+    "capital": 0,
+    "riskPerTrade": 5000
+  },
+  "storage": {
+    "dbFile": "data/workbench.db",
+    "exportsDir": "data/exports",
+    "backupsDir": "data/backups",
+    "logsDir": "data/logs"
+  },
+  "retention": {
+    "ticksDays": 30,
+    "trendDays": 60,
+    "alertsDays": 180,
+    "jobRunsDays": 30,
+    "auditDays": 30,
+    "quantDays": 30,
+    "marketDays": 30,
+    "backtestDays": 180
+  }
+}

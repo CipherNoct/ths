@@ -1,0 +1,69 @@
+# --- 环境与密钥 ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+cookies*.json
+*.har
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+venv*/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# --- Node / JS ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.npm/
+*.tsbuildinfo
+coverage/
+
+# --- 运行产物 / 数据 ---
+logs/
+*.log
+tmp/
+temp/
+.output/
+output/
+data/
+cache/
+*.db
+*.sqlite
+*.sqlite3
+
+# --- IDE / 编辑器 ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- 系统文件 ---
+.DS_Store
+Thumbs.db
+
+# --- 工作台运行时 ---
+config.json
+.playwright-mcp/
+*.pid
+coverage/
+
+# --- 前端构建产物 ---
+web/dist/

@@ -1,0 +1,143 @@
+/* thsWorkbench design tokens — single source aligned with UI_DESIGN.md */
+:root {
+  --font-ui: "Inter Variable", "Inter", "PingFang SC", "HarmonyOS Sans SC", "Noto Sans SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --bg-canvas: #07090c;
+  --bg-surface: #0e1217;
+  --bg-surface-raised: #141a21;
+  --bg-surface-overlay: #1a212b;
+  --bg-inset: #090c10;
+  --bg-hover: rgba(255, 255, 255, 0.045);
+  --bg-active: rgba(255, 255, 255, 0.075);
+
+  --border-subtle: #1a2029;
+  --border-default: #27313e;
+  --border-strong: #3b4857;
+
+  --text-primary: #edf2f7;
+  --text-secondary: #98a6b6;
+  --text-tertiary: #8492a3;
+  --text-disabled: #45505e;
+
+  --accent: #4f8fff;
+  --accent-hover: #6ea3ff;
+  --accent-muted: rgba(79, 143, 255, 0.13);
+
+  --market-up: #f2555f;
+  --market-down: #2bc48a;
+  --market-flat: #8a97a6;
+  --market-up-bg: rgba(242, 85, 95, 0.12);
+  --market-down-bg: rgba(43, 196, 138, 0.12);
+
+  --risk-critical: #ff5d5d;
+  --risk-warn: #f3a712;
+  --risk-info: #6bb7ff;
+  --observe: #8da6c6;
+  --observe-bg: rgba(141, 166, 198, 0.1);
+  --success: #2bc48a;
+  --danger: #e5484d;
+  --focus-ring: #4f8fff;
+
+  --chart-grid: #1a2029;
+  --chart-cross: #3b4857;
+  --ma5: #e8c547;
+  --ma10: #5b8dff;
+  --ma20: #c084fc;
+  --ma60: #fb7185;
+  --level-support: #34d399;
+  --level-resistance: #fbbf24;
+  --level-stop: #ff5c5c;
+
+  --radius-control: 5px;
+  --radius-panel: 8px;
+  --radius-overlay: 10px;
+
+  --shadow-panel: inset 0 1px 0 rgba(255, 255, 255, 0.035), 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-overlay: 0 14px 36px rgba(0, 0, 0, 0.5), 0 0 0 1px var(--border-default);
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --dur-fast: 100ms;
+  --dur-med: 160ms;
+
+  --topbar-h: 52px;
+  --strip-h: 30px;
+  --sidenav-w: 244px;
+  --rail-w: 292px;
+}
+
+html[data-theme="light"] {
+  --bg-canvas: #f2f4f7;
+  --bg-surface: #ffffff;
+  --bg-surface-raised: #f8fafc;
+  --bg-surface-overlay: #ffffff;
+  --bg-inset: #f1f4f8;
+  --bg-hover: rgba(15, 23, 42, 0.04);
+  --bg-active: rgba(15, 23, 42, 0.07);
+  --border-subtle: #e6eaf0;
+  --border-default: #d4dbe4;
+  --border-strong: #b6c0cd;
+  --text-primary: #0f1720;
+  --text-secondary: #526071;
+  --text-tertiary: #59687a;
+  --text-disabled: #b0b9c4;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-muted: rgba(37, 99, 235, 0.1);
+  --market-up: #d92d3a;
+  --market-down: #087a56;
+  --market-flat: #6b7480;
+  --market-up-bg: rgba(217, 45, 58, 0.1);
+  --market-down-bg: rgba(8, 122, 86, 0.1);
+  --risk-critical: #d92d20;
+  --risk-warn: #b45309;
+  --risk-info: #1d4ed8;
+  --observe: #5a6f8a;
+  --observe-bg: rgba(90, 111, 138, 0.1);
+  --success: #0e9f6e;
+  --danger: #d92d20;
+  --chart-grid: #e8ebf0;
+  --chart-cross: #b4becb;
+  --ma5: #b58a10;
+  --ma10: #2563eb;
+  --ma20: #7e3ff2;
+  --ma60: #d6336c;
+  --level-support: #0e9f6e;
+  --level-resistance: #b45309;
+  --level-stop: #d92d20;
+  --shadow-panel: 0 1px 2px rgba(15, 23, 42, 0.04), 0 1px 0 rgba(255, 255, 255, 0.6) inset;
+  --shadow-overlay: 0 14px 36px rgba(15, 23, 42, 0.14), 0 0 0 1px var(--border-default);
+}
+
+html[data-color="intl"] {
+  --market-up: #2ebd85;
+  --market-down: #f05a62;
+  --market-up-bg: rgba(46, 189, 133, 0.12);
+  --market-down-bg: rgba(240, 90, 98, 0.12);
+}
+html[data-theme="light"][data-color="intl"] {
+  --market-up: #0e9f6e;
+  --market-down: #d9363e;
+  --market-up-bg: rgba(14, 159, 110, 0.1);
+  --market-down-bg: rgba(217, 54, 62, 0.1);
+}
+html[data-color="colorblind"] {
+  --market-up: #3b82f6;
+  --market-down: #f59e0b;
+  --market-up-bg: rgba(59, 130, 246, 0.12);
+  --market-down-bg: rgba(245, 158, 11, 0.12);
+}
+html[data-theme="light"][data-color="colorblind"] {
+  --market-up: #2563eb;
+  --market-down: #b45309;
+  --market-up-bg: rgba(37, 99, 235, 0.1);
+  --market-down-bg: rgba(180, 83, 9, 0.1);
+}
+
+html[data-density="comfortable"] {
+  --row-h: 38px;
+  --cell-py: 8px;
+}
+html[data-density="compact"] {
+  --row-h: 32px;
+  --cell-py: 6px;
+}

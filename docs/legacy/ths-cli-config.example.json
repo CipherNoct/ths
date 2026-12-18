@@ -1,0 +1,37 @@
+{
+  "bridge": {
+    "host": "127.0.0.1",
+    "port": 19429,
+    "token": "",
+    "heartbeatInterval": 30000,
+    "heartbeatTimeout": 10000,
+    "heartbeatMaxFailures": 3,
+    "requestTimeout": 30000
+  },
+  "cache": {
+    "ttlMinutes": {
+      "day": 10,
+      "week": 30,
+      "month": 60,
+      "quarter": 60,
+      "60min": 1,
+      "120min": 1
+    }
+  },
+  "scan": {
+    "delayMs": 500
+  },
+  "score": {
+    "weights": {
+      "trend": 0.25,
+      "momentum": 0.20,
+      "volume": 0.15,
+      "swing": 0.15,
+      "risk": 0.10,
+      "pattern": 0.15
+    }
+  },
+  "position": {
+    "risk": 5000
+  }
+}

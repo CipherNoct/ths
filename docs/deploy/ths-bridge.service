@@ -1,0 +1,15 @@
+# systemd user unit 示例（Bridge Server）
+# 安装到 ~/.config/systemd/user/ths-bridge.service
+[Unit]
+Description=thsWorkbench Bridge Server (同花顺浏览器桥接)
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/project/thsWorkbench
+ExecStart=/usr/bin/node %h/project/thsWorkbench/bridge-server.js
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

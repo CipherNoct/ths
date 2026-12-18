@@ -1,0 +1,17 @@
+# systemd user unit 示例（安装到 ~/.config/systemd/user/ths-workbench.service）
+# systemctl --user daemon-reload && systemctl --user enable --now ths-workbench
+# 需要先启动 Bridge：可将 bridge-server.js 另建一个 unit（WorkingDirectory 同目录，ExecStart=/usr/bin/node /path/to/thsWorkbench/bridge-server.js）
+[Unit]
+Description=thsWorkbench (同花顺自选股实时监控与后台量化工作台)
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/project/thsWorkbench
+ExecStart=/usr/bin/node %h/project/thsWorkbench/workbench.js
+Restart=on-failure
+RestartSec=3
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=default.target
