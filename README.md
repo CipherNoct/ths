@@ -1,7 +1,7 @@
 # thsWorkbench
 
 同花顺自选股实时监控 + 后台量化计算工作台。
-以 [`ths-cli`](../ths-cli) 为基座完全迁入并深度适配：单 Node 进程（HTTP/WS 网关 + 实时轮询 + 后台量化调度 + SQLite），浏览器本地 Web 界面（Vue 3 + TypeScript + ECharts）。
+以 [`ths-cli`](../cli) 为基座完全迁入并深度适配：单 Node 进程（HTTP/WS 网关 + 实时轮询 + 后台量化调度 + SQLite），浏览器本地 Web 界面（Vue 3 + TypeScript + ECharts）。
 
 > 仅用于个人学习与研究，行情数据来自同花顺公开接口（Bridge 油猴 / Node 直连降级），不提供自动下单，不构成投资建议。观察信号仅为盘中量化提示，不是买卖指令。
 
